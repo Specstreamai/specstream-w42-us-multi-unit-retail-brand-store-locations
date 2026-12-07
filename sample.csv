@@ -1,0 +1,51 @@
+brand_label,scale_label,sector_label,cat_label,city_label,state_name,region_label,hours_label,wikidata_id,source_url
+Starbucks,National Chains,Restaurants and Cafes,Cafes,Vista,California,West,Standard Hours,Q37158,https://www.starbucks.com/apiproxy/v1/locations?lat=[redacted]&lng=-[redacted]
+Taco Bell,National Chains,QSR and Fast Food,Fast food restaurants,Vista,California,West,Extended Hours,Q752941,https://locations.tacobell.com/ca/vista/910-east-vista-way.html
+Jamba,Regional Chains,QSR and Fast Food,Fast food restaurants,La Jolla,California,West,Standard Hours,Q3088784,https://locations.jamba.com/ca/la-jolla/9500-gilman-dr
+Panda Express,National Chains,QSR and Fast Food,Fast food restaurants,La Jolla,California,West,,Q1358690,https://www.pandaexpress.com/locations/ca/la-jolla/786
+Taco Bell,National Chains,QSR and Fast Food,Fast food restaurants,La Jolla,California,West,Extended Hours,Q752941,https://locations.tacobell.com/ca/la-jolla/3135-matthews-lane.html
+Panda Express,National Chains,QSR and Fast Food,Fast food restaurants,San Marcos,California,West,,Q1358690,https://www.pandaexpress.com/locations/ca/san-marcos/2337
+Qdoba,Regional Chains,QSR and Fast Food,Fast food restaurants,San Marcos,California,West,Standard Hours,Q1363885,https://locations.qdoba.com/us/ca/san-marcos/333-s-twin-oaks-valley-rd
+Auntie Anne's,National Chains,QSR and Fast Food,Fast food restaurants,San Diego,California,West,Standard Hours,Q4822010,https://locations.auntieannes.com/ca/san-diego/111-west-harbor-drive
+Ben & Jerry's,Regional Chains,Restaurants and Cafes,Ice cream shops,San Diego,California,West,Standard Hours,Q816412,https://hosted.where2getit.com/benjerry/rest/getlist
+Blue Bottle Coffee,Multi Unit Brands,Restaurants and Cafes,Cafes,San Diego,California,West,,Q4928917,https://bluebottlecoffee.com/us/eng/cafes/downtown-san-diego
+Bruegger's Bagels,Regional Chains,QSR and Fast Food,Fast food restaurants,San Diego,California,West,Standard Hours,Q4978656,https://locations.brueggers.com/us/ca/san-diego/1080-b-street
+Bruegger's Bagels,Regional Chains,QSR and Fast Food,Fast food restaurants,San Diego,California,West,Standard Hours,Q4978656,https://locations.brueggers.com/us/ca/san-diego/655-west-broadway
+CAVA,Regional Chains,Restaurants and Cafes,Restaurants,San Diego,California,West,Standard Hours,Q85751038,https://cava.com/locations#AL/front-and-broadway-ca
+Chipotle,National Chains,QSR and Fast Food,Fast food restaurants,San Diego,California,West,Extended Hours,Q465751,https://locations.chipotle.com/ca/san-diego/101-w-broadway
+Corner Bakery,Multi Unit Brands,Restaurants and Cafes,Cafes,San Diego,California,West,,Q5171598,https://cornerbakerycafe.com/location/corner-bakery-cafe-first-broadway/
+Del Taco,Regional Chains,QSR and Fast Food,Fast food restaurants,San Diego,California,West,Extended Hours,Q1183818,https://locations.deltaco.com/us/ca/san-diego/1155-b-street
+Domino's,National Chains,QSR and Fast Food,Fast food restaurants,San Diego,California,West,Extended Hours,Q839466,https://pizza.dominos.com/california/san-diego/1350-6th-ave-ste-185
+Dunkin',National Chains,QSR and Fast Food,Fast food restaurants,San Diego,California,West,Standard Hours,Q847743,https://www.dunkindonuts.com/locations/us/ca/san-diego/225-broadway/store-356574/
+Dunkin',National Chains,QSR and Fast Food,Fast food restaurants,San Diego,California,West,Standard Hours,Q847743,https://www.dunkindonuts.com/locations/us/ca/san-diego/605-c-st/store-359203/
+Einstein Bros. Bagels,Regional Chains,QSR and Fast Food,Fast food restaurants,San Diego,California,West,Extended Hours,Q5349788,https://locations.einsteinbros.com/us/ca/san-diego/3665-n-harbor-dr
+Fleming's,Multi Unit Brands,Restaurants and Cafes,Restaurants,San Diego,California,West,Extended Hours,Q5458552,https://www.flemingssteakhouse.com/locations/ca/san-diego
+Handel's Homemade Ice Cream,Regional Chains,Restaurants and Cafes,Ice cream shops,San Diego,California,West,Extended Hours,Q16983222,https://handelsicecream.com/store/little-italy/
+Insomnia Cookies,Regional Chains,Restaurants and Cafes,Pastry stores,San Diego,California,West,Extended Hours,Q16997024,https://api.insomniacookies.com/graphql
+Jimmy John's,National Chains,QSR and Fast Food,Fast food restaurants,San Diego,California,West,Standard Hours,Q1689380,https://locations.jimmyjohns.com/ca/san-diego/sandwiches-4393.html
+Mastro's Restaurants,Multi Unit Brands,Restaurants and Cafes,Restaurants,San Diego,California,West,Extended Hours,Q108485669,https://www.mastrosrestaurants.com/location/mastros-ocean-club-san-diego/
+Morton's The Steakhouse,Multi Unit Brands,Restaurants and Cafes,Restaurants,San Diego,California,West,Extended Hours,Q17022759,https://www.mortons.com/location/mortons-the-steakhouse-san-diego-ca/
+Nick The Greek,Multi Unit Brands,QSR and Fast Food,Fast food restaurants,San Diego,California,West,Extended Hours,Q117222612,https://www.nickthegreek.com/?location=san-diego-san-diego-ca
+Nékter Juice Bar,Regional Chains,QSR and Fast Food,Fast food restaurants,San Diego,California,West,,Q112826281,https://locations.nekterjuicebar.com/ll/us/ca/san-diego/969-market-street/
+Papa John's,National Chains,QSR and Fast Food,Fast food restaurants,San Diego,California,West,Extended Hours,Q2759586,https://locations.papajohns.com/united-states/ca/92101/san-diego/1001-broadway
+Peet's Coffee,Regional Chains,Restaurants and Cafes,Cafes,San Diego,California,West,,Q1094101,https://stockist.co/api/v1/u5687/locations/all
+Qdoba,Regional Chains,QSR and Fast Food,Fast food restaurants,San Diego,California,West,Standard Hours,Q1363885,https://locations.qdoba.com/us/ca/san-diego/3225-north-harbor-dr
+Ruth's Chris Steak House,Regional Chains,Restaurants and Cafes,Restaurants,San Diego,California,West,Extended Hours,Q7382829,https://www.ruthschris.com/locations/ca/san-diego/san-diego/7310
+Shake Shack,Regional Chains,QSR and Fast Food,Fast food restaurants,San Diego,California,West,Extended Hours,Q1058722,https://shakeshack.com/location/little-italy-san-diego-ca
+Starbucks,National Chains,Restaurants and Cafes,Cafes,San Diego,California,West,Standard Hours,Q37158,https://www.starbucks.com/apiproxy/v1/locations?lat=[redacted]&lng=-[redacted]
+Starbucks,National Chains,Restaurants and Cafes,Cafes,San Diego,California,West,Extended Hours,Q37158,https://www.starbucks.com/apiproxy/v1/locations?lat=[redacted]&lng=-[redacted]
+Subway,National Chains,QSR and Fast Food,Fast food restaurants,San Diego,California,West,,Q244457,https://github.com/alltheplaces/alltheplaces/blob/master/locations/spiders/subway_us.py
+The Cheesecake Factory,Regional Chains,Restaurants and Cafes,Restaurants,San Diego,California,West,Extended Hours,Q1045842,https://locations.thecheesecakefactory.com/ca/san-diego-169.html
+The Taco Stand,Multi Unit Brands,QSR and Fast Food,Fast food restaurants,San Diego,California,West,Extended Hours,,https://www.thetacostand.com/location/san-diego-airport
+The Taco Stand,Multi Unit Brands,QSR and Fast Food,Fast food restaurants,San Diego,California,West,Extended Hours,,https://www.thetacostand.com/location/san-diego-downtown
+Domino's,National Chains,QSR and Fast Food,Fast food restaurants,San Diego,California,West,Extended Hours,Q839466,https://pizza.dominos.com/california/san-diego/5075-federal-blvd
+KFC,National Chains,QSR and Fast Food,Fast food restaurants,San Diego,California,West,Standard Hours,Q524757,https://locations.kfc.com/ca/san-diego/3195-market-street
+Little Caesars,National Chains,QSR and Fast Food,Fast food restaurants,San Diego,California,West,Extended Hours,Q1393809,https://littlecaesars.com/en-us/store/7969
+Pizza Hut,National Chains,Restaurants and Cafes,Restaurants,San Diego,California,West,Extended Hours,Q191615,https://locations.pizzahut.com/ca/san-diego/2931-market-st
+Taco Bell,National Chains,QSR and Fast Food,Fast food restaurants,San Diego,California,West,Extended Hours,Q752941,https://locations.tacobell.com/ca/san-diego/3195-market-st.html
+Chipotle,National Chains,QSR and Fast Food,Fast food restaurants,San Diego,California,West,Extended Hours,Q465751,https://locations.chipotle.com/ca/san-diego/734-university-ave
+Domino's,National Chains,QSR and Fast Food,Fast food restaurants,San Diego,California,West,Extended Hours,Q839466,https://pizza.dominos.com/california/san-diego/126-washington-st
+Dunkin',National Chains,QSR and Fast Food,Fast food restaurants,San Diego,California,West,Standard Hours,Q847743,https://www.dunkindonuts.com/locations/us/ca/san-diego/409-washington-st/store-358515/
+Einstein Bros. Bagels,Regional Chains,QSR and Fast Food,Fast food restaurants,San Diego,California,West,Standard Hours,Q5349788,https://locations.einsteinbros.com/us/ca/san-diego/420-robinson-ave
+Five Guys,National Chains,QSR and Fast Food,Fast food restaurants,San Diego,California,West,Extended Hours,Q1131810,https://restaurants.fiveguys.com/670-university-ave
+Handel's Homemade Ice Cream,Regional Chains,Restaurants and Cafes,Ice cream shops,San Diego,California,West,Extended Hours,Q16983222,https://handelsicecream.com/store/hillcrest/
